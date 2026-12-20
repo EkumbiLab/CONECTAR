@@ -53,6 +53,8 @@ kotlin {
 dependencies {
     implementation(project(":core-translate"))
     implementation(project(":feature-keyboard"))
+    implementation(project(":core-memory"))
+    implementation(project(":feature-notify"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)

@@ -53,10 +53,13 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        val translator = (application as ConectarApp).translator
+        val app = application as ConectarApp
         setContent {
             MaterialTheme {
-                TranslateTestScreen(translator, resumeTick)
+                TranslateTestScreen(app.translator, resumeTick) {
+                    NotifySetupCard(resumeTick)
+                    ContactsCard(app.memory)
+                }
             }
         }
     }
@@ -64,7 +67,11 @@ class MainActivity : ComponentActivity() {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TranslateTestScreen(translator: Translator, refreshTick: Int = 0) {
+fun TranslateTestScreen(
+    translator: Translator,
+    refreshTick: Int = 0,
+    extraCards: @Composable () -> Unit = {},
+) {
     var text by remember { mutableStateOf("") }
     var target by remember { mutableStateOf(Languages.all.first { it.code == "en" }) }
     var expanded by remember { mutableStateOf(false) }
@@ -88,6 +95,7 @@ fun TranslateTestScreen(translator: Translator, refreshTick: Int = 0) {
         ) {
             Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)
             KeyboardSetupCard(refreshTick)
+            extraCards()
             Text(stringResource(R.string.titulo_teste), style = MaterialTheme.typography.titleLarge)
 
             OutlinedTextField(

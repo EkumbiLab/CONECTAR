@@ -22,4 +22,20 @@
     <string name="teclado_passo3">3. Essayez ici : écrivez, choisissez la langue dans la barre et touchez Traduire.</string>
     <string name="teclado_campo_teste">Écrivez ici pour tester</string>
     <string name="teclado_privacidade">Conectar ne traduit jamais les champs de mot de passe, PIN ou carte. Android affiche un avertissement générique à l\'activation de tout clavier.</string>
+    <string name="nt_titulo">Répondre depuis la notification</string>
+    <string name="nt_explicacao">Quand un message dans une autre langue arrive sur WhatsApp, Messenger ou Telegram, Conectar affiche la traduction et un bouton pour répondre dans votre langue.</string>
+    <string name="nt_passo1">1. Donnez à Conectar l\'accès aux notifications.</string>
+    <string name="nt_passo1_ok">1. Accès aux notifications actif ✓</string>
+    <string name="nt_dar_acesso">Donner l\'accès</string>
+    <string name="nt_passo2">2. Autorisez Conectar à afficher des notifications.</string>
+    <string name="nt_passo2_ok">2. Notifications autorisées ✓</string>
+    <string name="nt_permitir">Autoriser les notifications</string>
+    <string name="nt_minha_lingua">Ma langue</string>
+    <string name="nt_privacidade">Conectar lit uniquement WhatsApp, WhatsApp Business, Messenger et Telegram. Les 20 derniers messages de chaque conversation restent chiffrés sur votre téléphone uniquement.</string>
+    <string name="ct_titulo">Contacts</string>
+    <string name="ct_vazio">Les contacts apparaissent ici après le premier message traduit.</string>
+    <string name="ct_auto">langue détectée</string>
+    <string name="ct_manual">langue choisie par vous</string>
+    <string name="ct_esquecer">Oublier ce contact</string>
+    <string name="ct_desconhecida">Langue ?</string>
 </resources>

@@ -2,6 +2,9 @@ package com.ekumbilab.conectar
 
 import android.app.Application
 import android.content.Context
+import com.ekumbilab.conectar.memory.ConectarDatabase
+import com.ekumbilab.conectar.memory.ContactMemory
+import com.ekumbilab.conectar.memory.MemoryProvider
 import com.ekumbilab.conectar.translate.CloudTranslator
 import com.ekumbilab.conectar.translate.OfflineTranslator
 import com.ekumbilab.conectar.translate.RoutingTranslator
@@ -9,7 +12,10 @@ import com.ekumbilab.conectar.translate.Translator
 import com.ekumbilab.conectar.translate.TranslatorProvider
 import java.util.UUID
 
-class ConectarApp : Application(), TranslatorProvider {
+class ConectarApp : Application(), TranslatorProvider, MemoryProvider {
+
+    /** Aberta só quando é precisa (a primeira mensagem ou o ecrã de contactos). */
+    override val memory: ContactMemory by lazy { ContactMemory(ConectarDatabase.get(this).dao()) }
 
     override lateinit var translator: Translator
 

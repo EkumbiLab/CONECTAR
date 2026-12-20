@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nt_servico">Conectar — message translation</string>
+    <string name="nt_canal">Translated messages</string>
+    <string name="nt_canal_desc">Translations of WhatsApp, Messenger and Telegram messages</string>
+    <string name="nt_original">Original: %1$s</string>
+    <string name="nt_responder">Reply translated</string>
+    <string name="nt_responder_dica">Type in your language…</string>
+    <string name="nt_enviado">Sent: %1$s</string>
+    <string name="nt_enviado_retro">Sent: %1$s\n↩ %2$s</string>
+    <string name="nt_abrir_chat">Could not reply from here. Open the conversation in the app.</string>
+    <string name="nt_erro">Could not translate this message.</string>
+</resources>

@@ -18,3 +18,5 @@ rootProject.name = "Conectar"
 include(":app")
 include(":core-translate")
 include(":feature-keyboard")
+include(":core-memory")
+include(":feature-notify")
