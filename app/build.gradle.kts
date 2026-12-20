@@ -20,16 +20,35 @@ android {
         applicationId = "com.ekumbilab.conectar"
         minSdk = 28
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        // Cada compilação no GitHub tem um número maior (a Play Store exige que suba sempre).
+        val run = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
+        versionCode = 100 + run
+        versionName = "1.0.$run"
 
         buildConfigField("String", "SERVER_URL", "\"$serverUrl\"")
         buildConfigField("String", "APP_KEY", "\"$appKey\"")
         buildConfigField("boolean", "TESTE_TOTAL", "$testeTotal")
     }
 
+    // Chave de envio (upload key). A chave final do app fica com a Google (Play App Signing).
+    // O workflow "loja" recria o ficheiro a partir dos segredos privados do GitHub.
+    val keystorePath: String? = System.getenv("CONECTAR_KEYSTORE_PATH")
+    val keystorePassword: String? = System.getenv("CONECTAR_UPLOAD_PASSWORD")
+    signingConfigs {
+        if (keystorePath != null && !keystorePassword.isNullOrEmpty()) {
+            create("upload") {
+                storeFile = file(keystorePath)
+                storeType = "pkcs12"
+                storePassword = keystorePassword
+                keyAlias = "conectar-upload"
+                keyPassword = keystorePassword
+            }
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("upload")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

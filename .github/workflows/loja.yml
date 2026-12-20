@@ -1,0 +1,87 @@
+name: Versão para a loja
+
+# Corre quando se envia uma etiqueta "v..." ou ao carregar em "Run workflow" no GitHub.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aab:
+    name: AAB assinado
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+
+      # A chave vive só nos segredos privados do GitHub; nunca no repositório.
+      - name: Recriar a chave de envio a partir dos segredos
+        env:
+          KEYSTORE_B64: ${{ secrets.CONECTAR_UPLOAD_KEYSTORE }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then
+            echo "::warning::Faltam os segredos da chave. O AAB sai SEM assinatura (só testa a compilação)."
+            exit 0
+          fi
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/conectar-upload.p12"
+          echo "CONECTAR_KEYSTORE_PATH=$RUNNER_TEMP/conectar-upload.p12" >> "$GITHUB_ENV"
+
+      - name: Compilar AAB de produção
+        env:
+          CONECTAR_UPLOAD_PASSWORD: ${{ secrets.CONECTAR_UPLOAD_PASSWORD }}
+          CONECTAR_SERVER_URL: ${{ secrets.CONECTAR_SERVER_URL }}
+          CONECTAR_APP_KEY: ${{ secrets.CONECTAR_APP_KEY }}
+        run: gradle bundleRelease --stacktrace
+
+      - name: Verificar assinatura
+        id: verificar
+        run: |
+          AAB=app/build/outputs/bundle/release/app-release.aab
+          ls -la "$AAB"
+          if jarsigner -verify "$AAB" | grep -q "jar verified"; then
+            echo "assinado=sim" >> "$GITHUB_OUTPUT"
+            keytool -printcert -jarfile "$AAB" | grep -E "Owner|SHA256" | head -3
+          else
+            echo "assinado=nao" >> "$GITHUB_OUTPUT"
+            echo "::warning::AAB não assinado."
+          fi
+          cp "$AAB" "Conectar-${GITHUB_RUN_NUMBER}.aab"
+
+      - name: Apagar a chave do computador do GitHub
+        if: always()
+        run: rm -f "$RUNNER_TEMP/conectar-upload.p12"
+
+      - name: Guardar o AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: conectar-aab
+          path: Conectar-*.aab
+          retention-days: 30
+
+      - name: Rascunho privado com o AAB
+        if: steps.verificar.outputs.assinado == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete loja --yes || true
+          gh release create loja Conectar-*.aab --draft --target "$GITHUB_SHA" \
+            --title "Conectar — versão para a Play Store" \
+            --notes "AAB assinado com a chave de envio. Rascunho: só os membros do repositório o veem. Enviar para Play Console > Testes > Teste fechado."
+
+      - name: Falhar se não estiver assinado
+        if: steps.verificar.outputs.assinado != 'sim'
+        run: |
+          echo "::error::A compilação correu bem, mas falta assinar: adicione os segredos CONECTAR_UPLOAD_KEYSTORE e CONECTAR_UPLOAD_PASSWORD."
+          exit 1
