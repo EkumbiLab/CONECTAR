@@ -1,8 +1,10 @@
 name: Versão para a loja
 
-# Corre quando se envia uma etiqueta "v..." ou ao carregar em "Run workflow" no GitHub.
+# Corre quando o código é enviado para o ramo "loja", com uma etiqueta "v...",
+# ou ao carregar em "Run workflow" no separador Actions do GitHub.
 on:
   push:
+    branches: [loja]
     tags: ["v*"]
   workflow_dispatch:
 
