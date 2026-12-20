@@ -97,7 +97,7 @@ Conectar: the whole world in one conversation.
 
 **Nom de l'application (29) :** Conectar : Traducteur de chat
 
-**Description courte (76) :** Traduisez WhatsApp, Messenger et Telegram dans les deux sens, sans copier.
+**Description courte (74) :** Traduisez WhatsApp, Messenger et Telegram dans les deux sens, sans copier.
 
 **Description complète :**
 
