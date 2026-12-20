@@ -52,4 +52,22 @@
     <string name="pl_restaurar">Restaurer l\'achat</string>
     <string name="pl_gerir">Gérer ou annuler l\'abonnement</string>
     <string name="pl_honesto">Aucuns frais cachés : annulez quand vous voulez dans le Play Store, en 2 touches.</string>
+    <string name="ob_saltar">Passer</string>
+    <string name="ob_voltar">Retour</string>
+    <string name="ob_seguinte">Suivant</string>
+    <string name="ob_comecar">Commencer</string>
+    <string name="ob1_titulo">Parlez au monde dans votre langue</string>
+    <string name="ob1_texto">Conectar traduit vos conversations WhatsApp, Messenger et Telegram dans les deux sens, sans copier-coller.</string>
+    <string name="ob1_pontos">• Lisez chaque message dans votre langue
+• Répondez dans votre langue, envoyez dans la sienne
+• Conectar apprend la langue de chaque contact</string>
+    <string name="ob2_titulo">Quelle est votre langue ?</string>
+    <string name="ob2_texto">Les messages reçus seront traduits dans cette langue.</string>
+    <string name="ob3_titulo">Écrire dans n\'importe quelle langue</string>
+    <string name="ob3_texto">Activez le clavier Conectar. Écrivez dans votre langue, touchez Traduire et le message est prêt dans la langue du contact.</string>
+    <string name="ob3_aviso">Android affiche le même avertissement pour tout clavier. Conectar n\'enregistre pas ce que vous tapez et ne lit jamais les champs de mot de passe ou de carte.</string>
+    <string name="ob4_titulo">Lire et répondre sans ouvrir la conversation</string>
+    <string name="ob4_texto">Avec l\'accès aux notifications, Conectar affiche la traduction de chaque nouveau message et un bouton pour répondre traduit.</string>
+    <string name="ob5_titulo">C\'est prêt !</string>
+    <string name="ob5_texto">Vous pouvez modifier ces choix à tout moment sur l\'écran principal. Bonnes conversations !</string>
 </resources>

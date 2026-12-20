@@ -59,6 +59,11 @@ class MainActivity : ComponentActivity() {
         val app = application as ConectarApp
         setContent {
             MaterialTheme {
+                var onboarded by remember { mutableStateOf(OnboardingPrefs.isDone(this)) }
+                if (!onboarded) {
+                    OnboardingScreen(resumeTick) { onboarded = true }
+                    return@MaterialTheme
+                }
                 TranslateTestScreen(app.translator, resumeTick) {
                     if (app.planState.isTestMode) TestModeBanner()
                     PlanCard(app.planState, app.billing, app.quota, resumeTick)
