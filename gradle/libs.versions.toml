@@ -12,6 +12,7 @@ mlkitTranslate = "17.0.3"
 mlkitLangid = "17.0.6"
 junit = "4.13.2"
 ksp = "2.2.0-2.0.2"
+billing = "8.0.0"
 room = "2.7.2"
 sqlcipher = "4.6.1"
 sqlite = "2.5.2"
@@ -35,6 +36,7 @@ okhttp-mockwebserver = { group = "com.squareup.okhttp3", name = "mockwebserver",
 mlkit-translate = { group = "com.google.mlkit", name = "translate", version.ref = "mlkitTranslate" }
 mlkit-language-id = { group = "com.google.mlkit", name = "language-id", version.ref = "mlkitLangid" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+billing = { group = "com.android.billingclient", name = "billing", version.ref = "billing" }
 room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
 room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }

@@ -8,6 +8,10 @@ plugins {
 val serverUrl: String = System.getenv("CONECTAR_SERVER_URL") ?: (project.findProperty("conectar.serverUrl") as String? ?: "")
 val appKey: String = System.getenv("CONECTAR_APP_KEY") ?: (project.findProperty("conectar.appKey") as String? ?: "")
 
+// TESTE TOTAL: enquanto for true, todos têm o Pro desbloqueado sem pagar.
+// MUDAR PARA false ANTES DE PUBLICAR NA PRODUÇÃO.
+val testeTotal = true
+
 android {
     namespace = "com.ekumbilab.conectar"
     compileSdk = 36
@@ -21,6 +25,7 @@ android {
 
         buildConfigField("String", "SERVER_URL", "\"$serverUrl\"")
         buildConfigField("String", "APP_KEY", "\"$appKey\"")
+        buildConfigField("boolean", "TESTE_TOTAL", "$testeTotal")
     }
 
     buildTypes {
@@ -65,6 +70,7 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
     implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.billing)
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     testImplementation(libs.junit)

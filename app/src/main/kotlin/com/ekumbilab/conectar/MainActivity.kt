@@ -32,6 +32,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.ekumbilab.conectar.billing.PlanCard
+import com.ekumbilab.conectar.billing.TestModeBanner
 import com.ekumbilab.conectar.translate.DailyLimitException
 import com.ekumbilab.conectar.translate.Engine
 import com.ekumbilab.conectar.translate.LanguageNotSupportedOfflineException
@@ -48,6 +50,7 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         resumeTick++
+        (application as ConectarApp).billing.refresh()
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -57,6 +60,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             MaterialTheme {
                 TranslateTestScreen(app.translator, resumeTick) {
+                    if (app.planState.isTestMode) TestModeBanner()
+                    PlanCard(app.planState, app.billing, app.quota, resumeTick)
                     NotifySetupCard(resumeTick)
                     ContactsCard(app.memory)
                 }

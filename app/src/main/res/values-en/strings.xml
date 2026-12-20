@@ -38,4 +38,18 @@
     <string name="ct_manual">language chosen by you</string>
     <string name="ct_esquecer">Forget this contact</string>
     <string name="ct_desconhecida">Language?</string>
+    <string name="pl_modo_teste">🧪 Test mode: Conectar Pro is unlocked for everyone, free of charge.</string>
+    <string name="pl_titulo">Your plan</string>
+    <string name="pl_atual_pro">Conectar Pro active ✓</string>
+    <string name="pl_atual_teste">Pro (test mode) ✓ Unlimited translations.</string>
+    <string name="pl_atual_gratis">Free: %1$d translations left today.</string>
+    <string name="pl_beneficios">Pro: unlimited translations, AI translation with conversation context, tone, per-contact memory, no ads.</string>
+    <string name="pl_mensal">Pro monthly · %1$s</string>
+    <string name="pl_anual">Pro yearly · %1$s (save 37%%)</string>
+    <string name="pl_sem_loja">Purchases become available when the app is installed from the Play Store.</string>
+    <string name="pl_pendente">Payment pending: Pro activates as soon as Google confirms it.</string>
+    <string name="pl_erro">The purchase was not completed. Please try again.</string>
+    <string name="pl_restaurar">Restore purchase</string>
+    <string name="pl_gerir">Manage or cancel subscription</string>
+    <string name="pl_honesto">No hidden charges: cancel anytime in the Play Store in 2 taps.</string>
 </resources>

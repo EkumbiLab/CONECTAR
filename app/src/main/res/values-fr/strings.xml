@@ -38,4 +38,18 @@
     <string name="ct_manual">langue choisie par vous</string>
     <string name="ct_esquecer">Oublier ce contact</string>
     <string name="ct_desconhecida">Langue ?</string>
+    <string name="pl_modo_teste">🧪 Mode test : Conectar Pro est débloqué pour tous, gratuitement.</string>
+    <string name="pl_titulo">Votre forfait</string>
+    <string name="pl_atual_pro">Conectar Pro actif ✓</string>
+    <string name="pl_atual_teste">Pro (mode test) ✓ Traductions illimitées.</string>
+    <string name="pl_atual_gratis">Gratuit : il reste %1$d traductions aujourd\'hui.</string>
+    <string name="pl_beneficios">Pro : traductions illimitées, traduction par IA avec le contexte de la conversation, ton, mémoire par contact, sans publicité.</string>
+    <string name="pl_mensal">Pro mensuel · %1$s</string>
+    <string name="pl_anual">Pro annuel · %1$s (économisez 37 %%)</string>
+    <string name="pl_sem_loja">L\'achat sera disponible quand l\'application sera installée depuis le Play Store.</string>
+    <string name="pl_pendente">Paiement en attente : Pro s\'active dès que Google le confirme.</string>
+    <string name="pl_erro">L\'achat n\'a pas abouti. Réessayez.</string>
+    <string name="pl_restaurar">Restaurer l\'achat</string>
+    <string name="pl_gerir">Gérer ou annuler l\'abonnement</string>
+    <string name="pl_honesto">Aucuns frais cachés : annulez quand vous voulez dans le Play Store, en 2 touches.</string>
 </resources>
