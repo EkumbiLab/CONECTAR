@@ -1,0 +1,29 @@
+[
+  { "text": "Bom dia, mano! Tudo bem?", "targetLang": "en", "direction": "enviada" },
+  { "text": "kkkkk não acredito", "targetLang": "en", "direction": "enviada" },
+  { "text": "Está bué fixe, vamos já!", "targetLang": "fr", "direction": "enviada" },
+  { "text": "Quanto custa o saco de cimento? Preciso de 200 sacos até sexta.", "targetLang": "zh", "direction": "enviada", "tone": "comercial" },
+  { "text": "ok", "targetLang": "fr", "direction": "enviada" },
+  { "text": "Obrigado pela paciência, depois falamos.", "targetLang": "es", "direction": "enviada", "tone": "formal" },
+  { "text": "Tenho saudades tuas", "targetLang": "en", "direction": "enviada", "tone": "carinhoso" },
+  { "text": "Manda o *comprovativo* para 923 456 789 ou https://exemplo.ao/pagar", "targetLang": "en", "direction": "enviada" },
+  { "text": "Ele disse que vem amanhã, mas eu não confio.", "targetLang": "ln", "direction": "enviada" },
+  { "text": "Mbote, ozali malamu?", "targetLang": "pt", "direction": "recebida" },
+  { "text": "It's raining cats and dogs here lol", "targetLang": "pt", "direction": "recebida" },
+  { "text": "Can you break a leg tonight? 😂", "targetLang": "pt", "direction": "recebida" },
+  { "text": "Je suis crevé, on se voit demain ?", "targetLang": "pt", "direction": "recebida" },
+  { "text": "你好，价格可以再便宜一点吗？", "targetLang": "pt", "direction": "recebida" },
+  { "text": "¿Me puedes mandar la ubicación?", "targetLang": "pt", "direction": "recebida" },
+  { "text": "Habari yako? Nimefika salama.", "targetLang": "pt", "direction": "recebida" },
+  { "text": "مرحبا، متى يصل الطلب؟", "targetLang": "pt", "direction": "recebida" },
+  { "text": "Ich melde mich später, okay?", "targetLang": "pt", "direction": "recebida" },
+  { "text": "Ele não disse nada.", "targetLang": "en", "direction": "enviada",
+    "context": [
+      { "from": "contacto", "text": "Did you talk to Maria's brother?" },
+      { "from": "eu", "text": "Sim, ontem à noite." }
+    ] },
+  { "text": "Sim, pode ser às 15h.", "targetLang": "en", "direction": "enviada",
+    "context": [
+      { "from": "contacto", "text": "Can we meet tomorrow afternoon?" }
+    ] }
+]
