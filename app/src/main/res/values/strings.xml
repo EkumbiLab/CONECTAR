@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Conectar</string>
+    <string name="titulo_teste">Testar tradução</string>
+    <string name="campo_mensagem">Mensagem</string>
+    <string name="campo_idioma">Traduzir para</string>
+    <string name="botao_traduzir">Traduzir</string>
+    <string name="a_traduzir">A traduzir…</string>
+    <string name="retrotraducao">Retrotradução: %1$s</string>
+    <string name="detalhes">Motor: %1$s · %2$d ms</string>
+    <string name="motor_nuvem">IA (nuvem)</string>
+    <string name="motor_offline">Offline (no telemóvel)</string>
+    <string name="erro_limite">Chegou às 20 traduções grátis de hoje. Passe para o Pro para traduções ilimitadas.</string>
+    <string name="erro_sem_offline">Este idioma ainda não tem tradução offline. Precisa de internet.</string>
+    <string name="erro_generico">Não foi possível traduzir. Verifique a internet e tente de novo.</string>
+</resources>

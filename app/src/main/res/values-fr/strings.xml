@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titulo_teste">Tester la traduction</string>
+    <string name="campo_mensagem">Message</string>
+    <string name="campo_idioma">Traduire en</string>
+    <string name="botao_traduzir">Traduire</string>
+    <string name="a_traduzir">Traduction…</string>
+    <string name="retrotraducao">Traduction inverse : %1$s</string>
+    <string name="detalhes">Moteur : %1$s · %2$d ms</string>
+    <string name="motor_nuvem">IA (cloud)</string>
+    <string name="motor_offline">Hors ligne (sur l\'appareil)</string>
+    <string name="erro_limite">Vous avez utilisé les 20 traductions gratuites d\'aujourd\'hui. Passez à Pro pour des traductions illimitées.</string>
+    <string name="erro_sem_offline">Cette langue n\'a pas encore de traduction hors ligne. Internet est nécessaire.</string>
+    <string name="erro_generico">Traduction impossible. Vérifiez votre connexion et réessayez.</string>
+</resources>

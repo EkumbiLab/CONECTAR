@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titulo_teste">Test translation</string>
+    <string name="campo_mensagem">Message</string>
+    <string name="campo_idioma">Translate to</string>
+    <string name="botao_traduzir">Translate</string>
+    <string name="a_traduzir">Translating…</string>
+    <string name="retrotraducao">Back-translation: %1$s</string>
+    <string name="detalhes">Engine: %1$s · %2$d ms</string>
+    <string name="motor_nuvem">AI (cloud)</string>
+    <string name="motor_offline">Offline (on device)</string>
+    <string name="erro_limite">You have used today\'s 20 free translations. Go Pro for unlimited translations.</string>
+    <string name="erro_sem_offline">This language has no offline translation yet. Internet is required.</string>
+    <string name="erro_generico">Could not translate. Check your connection and try again.</string>
+</resources>
