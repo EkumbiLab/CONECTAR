@@ -1,5 +1,6 @@
 package com.ekumbilab.conectar.memory
 
+import android.content.Context
 import com.ekumbilab.conectar.translate.ContextMessage
 import com.ekumbilab.conectar.translate.Languages
 import com.ekumbilab.conectar.translate.Tone
@@ -100,4 +101,9 @@ class ContactMemory(private val dao: MemoryDao, private val clock: () -> Long = 
     suspend fun forget(contactId: String) = dao.deleteContact(contactId)
 
     suspend fun forgetAll() = dao.deleteAll()
+
+    companion object {
+        /** Abre a memória cifrada do telemóvel. */
+        fun open(context: Context): ContactMemory = ContactMemory(ConectarDatabase.get(context).dao())
+    }
 }
