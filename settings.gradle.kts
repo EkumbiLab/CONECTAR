@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 rootProject.name = "Conectar"
 include(":app")
 include(":core-translate")
+include(":feature-keyboard")

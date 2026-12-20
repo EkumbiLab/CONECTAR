@@ -24,6 +24,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -41,13 +42,21 @@ import com.ekumbilab.conectar.translate.Translator
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    /** Muda quando o utilizador volta das definições, para atualizar o estado do teclado. */
+    private var resumeTick by mutableIntStateOf(0)
+
+    override fun onResume() {
+        super.onResume()
+        resumeTick++
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val translator = (application as ConectarApp).translator
         setContent {
             MaterialTheme {
-                TranslateTestScreen(translator)
+                TranslateTestScreen(translator, resumeTick)
             }
         }
     }
@@ -55,7 +64,7 @@ class MainActivity : ComponentActivity() {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TranslateTestScreen(translator: Translator) {
+fun TranslateTestScreen(translator: Translator, refreshTick: Int = 0) {
     var text by remember { mutableStateOf("") }
     var target by remember { mutableStateOf(Languages.all.first { it.code == "en" }) }
     var expanded by remember { mutableStateOf(false) }
@@ -77,7 +86,9 @@ fun TranslateTestScreen(translator: Translator) {
                 .verticalScroll(rememberScrollState()),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Text(stringResource(R.string.titulo_teste), style = MaterialTheme.typography.headlineSmall)
+            Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)
+            KeyboardSetupCard(refreshTick)
+            Text(stringResource(R.string.titulo_teste), style = MaterialTheme.typography.titleLarge)
 
             OutlinedTextField(
                 value = text,

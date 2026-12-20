@@ -6,12 +6,12 @@ import com.ekumbilab.conectar.translate.CloudTranslator
 import com.ekumbilab.conectar.translate.OfflineTranslator
 import com.ekumbilab.conectar.translate.RoutingTranslator
 import com.ekumbilab.conectar.translate.Translator
+import com.ekumbilab.conectar.translate.TranslatorProvider
 import java.util.UUID
 
-class ConectarApp : Application() {
+class ConectarApp : Application(), TranslatorProvider {
 
-    lateinit var translator: Translator
-        private set
+    override lateinit var translator: Translator
 
     override fun onCreate() {
         super.onCreate()

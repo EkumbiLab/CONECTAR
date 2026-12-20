@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="teclado_nome">Conectar — teclado tradutor</string>
+    <string name="tk_traduzir">Traduzir</string>
+    <string name="tk_desfazer">Desfazer</string>
+    <string name="tk_a_traduzir">A traduzir…</string>
+    <string name="tk_escreva">Escreva a mensagem e toque em Traduzir.</string>
+    <string name="tk_vazio">Escreva primeiro a mensagem.</string>
+    <string name="tk_protegido">Campo protegido: o Conectar não traduz senhas nem números de cartão.</string>
+    <string name="tk_retro">↩ %1$s</string>
+    <string name="tk_limite">Chegou às 20 traduções grátis de hoje.</string>
+    <string name="tk_sem_offline">Este idioma precisa de internet.</string>
+    <string name="tk_erro">Não foi possível traduzir. Tente de novo.</string>
+    <string name="tk_desfeito">Texto original reposto.</string>
+    <string name="tk_tom">Tom</string>
+    <string name="tom_neutro">Neutro</string>
+    <string name="tom_formal">Formal</string>
+    <string name="tom_casual">Casual</string>
+    <string name="tom_carinhoso">Carinhoso</string>
+    <string name="tom_comercial">Comercial</string>
+</resources>

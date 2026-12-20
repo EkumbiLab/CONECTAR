@@ -13,4 +13,14 @@
     <string name="erro_limite">Chegou às 20 traduções grátis de hoje. Passe para o Pro para traduções ilimitadas.</string>
     <string name="erro_sem_offline">Este idioma ainda não tem tradução offline. Precisa de internet.</string>
     <string name="erro_generico">Não foi possível traduzir. Verifique a internet e tente de novo.</string>
+    <string name="teclado_titulo">Teclado tradutor</string>
+    <string name="teclado_passo1">1. Ative o teclado Conectar nas definições do Android.</string>
+    <string name="teclado_passo1_ok">1. Teclado ativado ✓</string>
+    <string name="teclado_ativar">Ativar o teclado</string>
+    <string name="teclado_passo2">2. Escolha o Conectar como teclado.</string>
+    <string name="teclado_passo2_ok">2. Conectar é o teclado atual ✓</string>
+    <string name="teclado_escolher">Escolher teclado</string>
+    <string name="teclado_passo3">3. Experimente aqui: escreva em português, escolha o idioma na barra e toque em Traduzir.</string>
+    <string name="teclado_campo_teste">Escreva aqui para testar</string>
+    <string name="teclado_privacidade">O Conectar nunca traduz campos de senha, PIN ou cartão. O Android mostra um aviso genérico ao ativar qualquer teclado.</string>
 </resources>

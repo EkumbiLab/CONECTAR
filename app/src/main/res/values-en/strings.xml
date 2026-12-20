@@ -12,4 +12,14 @@
     <string name="erro_limite">You have used today\'s 20 free translations. Go Pro for unlimited translations.</string>
     <string name="erro_sem_offline">This language has no offline translation yet. Internet is required.</string>
     <string name="erro_generico">Could not translate. Check your connection and try again.</string>
+    <string name="teclado_titulo">Translator keyboard</string>
+    <string name="teclado_passo1">1. Enable the Conectar keyboard in Android settings.</string>
+    <string name="teclado_passo1_ok">1. Keyboard enabled ✓</string>
+    <string name="teclado_ativar">Enable keyboard</string>
+    <string name="teclado_passo2">2. Choose Conectar as your keyboard.</string>
+    <string name="teclado_passo2_ok">2. Conectar is the current keyboard ✓</string>
+    <string name="teclado_escolher">Choose keyboard</string>
+    <string name="teclado_passo3">3. Try it here: type, pick the language in the bar and tap Translate.</string>
+    <string name="teclado_campo_teste">Type here to test</string>
+    <string name="teclado_privacidade">Conectar never translates password, PIN or card fields. Android shows a generic warning when enabling any keyboard.</string>
 </resources>

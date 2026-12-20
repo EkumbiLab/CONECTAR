@@ -12,4 +12,14 @@
     <string name="erro_limite">Vous avez utilisé les 20 traductions gratuites d\'aujourd\'hui. Passez à Pro pour des traductions illimitées.</string>
     <string name="erro_sem_offline">Cette langue n\'a pas encore de traduction hors ligne. Internet est nécessaire.</string>
     <string name="erro_generico">Traduction impossible. Vérifiez votre connexion et réessayez.</string>
+    <string name="teclado_titulo">Clavier traducteur</string>
+    <string name="teclado_passo1">1. Activez le clavier Conectar dans les paramètres Android.</string>
+    <string name="teclado_passo1_ok">1. Clavier activé ✓</string>
+    <string name="teclado_ativar">Activer le clavier</string>
+    <string name="teclado_passo2">2. Choisissez Conectar comme clavier.</string>
+    <string name="teclado_passo2_ok">2. Conectar est le clavier actuel ✓</string>
+    <string name="teclado_escolher">Choisir le clavier</string>
+    <string name="teclado_passo3">3. Essayez ici : écrivez, choisissez la langue dans la barre et touchez Traduire.</string>
+    <string name="teclado_campo_teste">Écrivez ici pour tester</string>
+    <string name="teclado_privacidade">Conectar ne traduit jamais les champs de mot de passe, PIN ou carte. Android affiche un avertissement générique à l\'activation de tout clavier.</string>
 </resources>
